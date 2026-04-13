@@ -1,0 +1,194 @@
+{
+  "slides": [
+    {
+      "slide_index": 1,
+      "title": "AI Screenplays",
+      "bullets": [],
+      "visual_elements": "The slide features a large animated image in the style of the TV show 'South Park.' The scene depicts a man resembling Randy Marsh standing behind a large desk in an office with wood paneling and a big window showing a 'Hollywood' sign at sunset. On the desk are various items: gold award statues (resembling an Oscar and an Emmy), a red bobblehead figure of Cartman, an old-fashioned black telephone, and a partially obscured cardboard robot labeled 'A.W.E.S.O.M.-O.' Also on the desk are a brown journal and a document titled 'SCRIPT.' To the man's right, there's a globe, a fish tank with a green alien figure inside, and a framed picture showing a group of South Park characters. On the wall behind him hangs a framed picture displaying 'AWESOME-O' with 'LAME' stamped in red below it.",
+      "key_message": "This introductory slide uses a humorous South Park visual to set the stage for a discussion on AI-generated screenplays, referencing the 'AWESOM-O' episode."
+    },
+    {
+      "slide_index": 2,
+      "title": "Generating Long Documents",
+      "bullets": [
+        "AI can be used to generate long, coherent text documents",
+        "Books, reports, screenplays",
+        "Today we will build an agentic flow to generate screenplays for movies",
+        "This flow architecture can be generalized to other long text documents"
+      ],
+      "visual_elements": "The slide has a light gray background with a title in bold dark blue text at the top. Below the title are four bullet points in black text, left-aligned.",
+      "key_message": "This slide introduces the capability of AI to generate long documents, specifically highlighting screenplays as the focus for building a generalized agentic flow."
+    },
+    {
+      "slide_index": 3,
+      "title": "Challenge: \"One-Shot\" Long-Form",
+      "bullets": [
+        "It is difficult for an AI to generate a long coherent document in one-shot",
+        "Local vs global – the AI is good at writing small parts, but cannot maintain coherence across whole document",
+        "Becomes “lost in the middle”",
+        "Context drift – deep into the document, the AI can hallucinate or lose focus of what to write"
+      ],
+      "visual_elements": "The slide has a light gray background. The title is in large, bold dark blue text at the top. Below the title are two main bullet points in black text, with the second main bullet point having two sub-bullets, also in black text.",
+      "key_message": "This slide highlights the key challenge of using AI to generate long documents in a single pass, emphasizing issues like maintaining coherence and avoiding context drift."
+    },
+    {
+      "slide_index": 4,
+      "title": "Movie Screenplays",
+      "bullets": [
+        "Screenplays have many different elements the AI needs to capture",
+        "Story shape",
+        "Goals of \"sequences\" in the movie",
+        "Scene action and dialogue",
+        "Hierarchical structure of a screenplay",
+        "Premise – basic elements of the movie",
+        "Story arc – high level plot structure",
+        "Sequences – more detailed plot",
+        "Scenes – even more detailed plot"
+      ],
+      "visual_elements": "The slide has a light gray background. The title 'Movie Screenplays' is in large, bold dark blue text at the top. Below the title are two main bullet points in bold black text, each followed by multiple sub-bullets (indented with dashes) also in bold black text.",
+      "key_message": "This slide outlines the critical elements and the hierarchical structure of a screenplay that an AI needs to understand and capture for effective generation."
+    },
+    {
+      "slide_index": 5,
+      "title": "Screenplay Flow",
+      "bullets": [],
+      "visual_elements": "The slide features a dark blue flowchart diagram on a light gray background. The title 'Screenplay Flow' is in large, bold dark blue text at the top. The flowchart shows four rectangular nodes, each containing a bold white label, a smaller white filename (e.g., 'premise.json'), and a small icon of a cardboard box robot labeled 'A.W.E.S.O.M.-O'. The nodes and their connections are: a blue 'Premise' box, connected by an arrow to a purple 'Arc' box. The 'Arc' box is connected by an arrow to an orange 'Sequences' box, and also by a separate arrow to a green 'Scenes' box, positioned below the 'Sequences' box.",
+      "key_message": "This slide visually depicts the step-by-step, hierarchical agentic flow for generating a screenplay, moving from a high-level premise to detailed scenes."
+    },
+    {
+      "slide_index": 6,
+      "title": "Premise Agent",
+      "bullets": [
+        "A chat agent that discusses with you what your movie is about",
+        "- Title, logline (like an executive summary), characters, genre, central conflict",
+        "You can ask the agent to give ideas for the plot if you are stuck",
+        "This chat can take a few minutes even if you have a general sense about your movie (takes time to specify all the major elements of the movie)",
+        "This agent then creates a file premise.json"
+      ],
+      "visual_elements": "The slide has a light gray background. The title 'Premise Agent' is in large, bold dark blue text at the top. Below the title are four main bullet points in bold black text, with the first main bullet point having one sub-bullet, also in bold black text. In the top right corner, there is a small image of the cardboard robot character 'A.W.E.S.O.M.-O'.",
+      "key_message": "This slide describes the 'Premise Agent' as a conversational AI tool that helps users define core movie elements and generates a 'premise.json' file, detailing its interactive nature and time commitment."
+    },
+    {
+      "slide_index": 7,
+      "title": "Premise.json",
+      "bullets": [],
+      "visual_elements": "The slide has a light gray background with the title 'Premise.json' in large, bold dark blue text at the top. The main visual is a dark rectangular box resembling a code editor, displaying color-coded JSON text. The JSON object contains keys like 'project_id', 'title' ('Shadow of the Dark World'), 'writers' ('TBD'), 'source_script' (null), 'format_notes' ('Awesome-O generated this from a CLI chat.'), 'logline' (describing a fantasy quest for 'Link' and 'Princess Zelda' against 'Ganon'), 'genre' (an array with 'fantasy', 'action', 'adventure'), and 'themes' (an array with 'hero's journey', 'destiny', 'courage in the face of overwhelming evil', 'good versus evil', 'sacrifice').",
+      "key_message": "This slide provides a concrete example of the 'premise.json' file, showcasing the structured output generated by the Premise Agent with detailed movie elements like logline, genre, and themes."
+    },
+    {
+      "slide_index": 8,
+      "title": "Premise.json",
+      "bullets": [],
+      "visual_elements": "The slide has a light gray background with the title 'Premise.json' in large, bold dark blue text at the top. The main visual is a dark rectangular box resembling a code editor, displaying color-coded JSON text. This JSON continues from the previous slide, showing further details. Visible keys include 'central_conflict' (describing Link's race to stop Aganhim and Ganon), 'setting' (an object with 'primary_time' as 'High fantasy era, contemporary-feel for characters' and 'primary_places' as an array listing 'Hyrule Castle', 'Kakariko Village', 'Eastern Palace', 'Lost Woods', and 'Dark World'), and 'protagonists' (an array containing an object for 'Link' detailing his 'name', 'role' as 'Unassuming hero, destined to wield the Master Sword', and 'want' to rescue Zelda and prevent Aganhim and Ganon from destroying Hyrule). The JSON code is partially cut off at the bottom.",
+      "key_message": "This slide provides a continued, detailed example of the 'premise.json' file, illustrating how the AI agent structures the central conflict, setting, and protagonist information for a movie."
+    },
+    {
+      "slide_index": 9,
+      "title": "Premise.json",
+      "bullets": [],
+      "visual_elements": "The slide has a light gray background with the title 'Premise.json' in large, bold dark blue text at the top. The main visual is a dark rectangular box resembling a code editor, displaying color-coded JSON text. This JSON continues from the previous slide, showing the end of the 'protagonists' array, followed by a 'key_antagonist' object (name: 'Aghanim', role, want), a 'key_ally' object (name: 'Sahashrahla', role, want), and a 'stakes' key describing 'The total conquest of the Light World by the dark lord Ganon'. The JSON code is fully visible, ending with the closing curly brace for the main JSON object.",
+      "key_message": "This slide provides the final segment of the 'premise.json' example, detailing the antagonist, key ally, and the overarching stakes of the movie's plot."
+    },
+    {
+      "slide_index": 10,
+      "title": "Arc Agent",
+      "bullets": [
+        "A chat agent that discusses your movie story arc",
+        "Arc consists of multiple acts",
+        "Agent takes premise.json as input for context",
+        "You tell the agent what happens in each act, then ask it to draft the act, one at time",
+        "Premise file gives it context for the story arc",
+        "This agent then creates a file arc.json"
+      ],
+      "visual_elements": "The slide has a light gray background with the title 'Arc Agent' in large, bold dark blue text at the top. Below the title are four main bullet points in bold black text, with the first main bullet point having two sub-bullets. In the top right corner, there is a small image of the cardboard robot character 'A.W.E.S.O.M.-O'.",
+      "key_message": "This slide introduces the 'Arc Agent' as a chat-based tool that helps develop the movie's story arc by leveraging the 'premise.json' file and ultimately generating an 'arc.json' file."
+    },
+    {
+      "slide_index": 11,
+      "title": "Arc.json",
+      "bullets": [],
+      "visual_elements": "The slide has a light gray background with the title 'Arc.json' in large, bold dark blue text at the top. The main visual is a dark rectangular box resembling a code editor, displaying color-coded JSON text. The JSON object represents 'act: 3' of a story arc. It includes keys like 'label' ('Battle Aghanim and the Dark World'), 'approx_pages_note' (describing the act's length and nature), 'dramatic_question' (posing a central conflict), 'summary' (a detailed paragraph outlining the events of the act), 'turning_point_end' (describing the climax), and 'must_hit_beats' (an array of specific plot points for the act). A 'midpoint_note' is null.",
+      "key_message": "This slide presents a concrete example of the 'arc.json' file, detailing the structured output generated by the Arc Agent for a specific act of the movie, including its summary, dramatic question, and key plot beats."
+    },
+    {
+      "slide_index": 12,
+      "title": "Sequence Agent",
+      "bullets": [
+        "An automated agent (no chat) that writes the sequences of the movie for each act",
+        "Inputs per sequence",
+        "Premise.json, arc.json – give agent global view of the movie",
+        "All previous sequences generated so far – give agent local context for what should happen next",
+        "Primary sequence elements",
+        "Goal – what is the narrative purpose of this sequence",
+        "Key locations – locations in the sequence",
+        "Exit beat – how the sequence ends and transitions to next sequence",
+        "This agent then creates a file sequence.json"
+      ],
+      "visual_elements": "The slide has a light gray background with the title 'Sequence Agent' in large, bold dark blue text at the top. Below the title are four main bullet points in bold black text, with the second and third main bullet points each having multiple sub-bullets. In the top right corner, there is a small image of the cardboard robot character 'A.W.E.S.O.M.-O'.",
+      "key_message": "This slide introduces the 'Sequence Agent' as an automated tool that generates movie sequences for each act, leveraging global and local context, and defining key elements before outputting a 'sequence.json' file."
+    },
+    {
+      "slide_index": 13,
+      "title": "Sequence.json",
+      "bullets": [],
+      "visual_elements": "The slide has a light gray background with the title 'Sequence.json' in large, bold dark blue text at the top. The main visual is a dark rectangular box resembling a code editor, displaying color-coded JSON text. The JSON object contains keys like 'project_id', 'sequence_count' (8), 'note' (null), and a 'sequences' array. The first object within the 'sequences' array (labeled 'SEQ1') details a sequence for 'Zelda's Urgent Plea' in 'act: 1', including its 'goal' (establishing Link's call to adventure and equipping him), 'emotional_tone' ('Urgent, sorrowful, determined'), 'key_locations' (an array with 'Link's Home' and 'Hyrule Castle (Outer Walls)'), and an 'exit_beat' (describing Link arming himself and preparing to infiltrate Hyrule Castle).",
+      "key_message": "This slide provides a concrete example of the 'sequence.json' file, detailing the structured output generated by the Sequence Agent for an individual movie sequence, including its goal, emotional tone, key locations, and exit beat."
+    },
+    {
+      "slide_index": 14,
+      "title": "Scene Agent",
+      "bullets": [
+        "An automated agent (no chat) that writes the scenes of the movie for each sequence",
+        "Inputs per sequence",
+        "Premise.json, arc.json, sequence.json – give agent global view of the movie",
+        "All scenes generated so far in this sequence and the previous sequence – give agent local context for what should happen next",
+        "Primary scene elements",
+        "Slug line – location of the scene",
+        "Blocks – series of actions and dialogues in the scene",
+        "This agent then creates a file scenes.json"
+      ],
+      "visual_elements": "The slide has a light gray background with the title 'Scene Agent' in large, bold dark blue text at the top. Below the title are four main bullet points in bold black text, with the second and third main bullet points each having two sub-bullets. In the top right corner, there is a small image of the cardboard robot character 'A.W.E.S.O.M.-O'.",
+      "key_message": "This slide introduces the 'Scene Agent' as an automated tool responsible for generating detailed movie scenes, leveraging various JSON inputs for global and local context, and defining key scene elements before producing a 'scenes.json' file."
+    },
+    {
+      "slide_index": 15,
+      "title": "Scenes.json",
+      "bullets": [],
+      "visual_elements": "The slide has a light gray background with the title 'Scenes.json' in large, bold dark blue text at the top. The main visual is a dark rectangular box resembling a code editor, displaying color-coded JSON text. The JSON object starts with a 'scenes' array, containing one object for a specific scene. This scene object has keys like 'id' ('S0001'), 'slug_id' ('SEQ1-01'), 'slugline' ('INT. LINK'S HOME - NIGHT'), 'line_start' (null), and 'sequence_id' ('SEQ1'). It also includes a 'blocks' array, which contains multiple objects defining 'action' and 'dialogue' elements. The visible 'action' blocks describe Link sleeping, a whisper, and Link jolting awake. A 'dialogue' block features 'ZELDA (V.O.)' saying 'Link... help me... I'm trapped in the castle... Aghanim... has me...'. The final visible 'action' block describes Link clutching his head with visions of Hyrule Castle and Zelda's terrified face. The JSON code is fully visible on the slide.",
+      "key_message": "This slide provides a concrete, detailed example of the 'scenes.json' file, showcasing the structured output generated by the Scene Agent, including sluglines, action descriptions, and dialogue for a specific movie scene."
+    },
+    {
+      "slide_index": 16,
+      "title": "Enhancement Agents",
+      "bullets": [
+        "We can improve the agentic flow by using agents to enhance intermediate outputs",
+        "- Write better sequences or scenes",
+        "- Clean up the premise",
+        "- Make the arc more creative"
+      ],
+      "visual_elements": "The slide has a light gray background with the title 'Enhancement Agents' in large, bold dark blue text at the top. To the right of the bullet points is a detailed image of a golden robot with blue glowing eyes, pointing its left hand upwards. A green label on its chest reads 'ENHANCEMENT AGENT'. Below this, at the bottom of the slide, is a dark blue rectangular flowchart diagram, similar to slide 5 but with additions. The flowchart shows three main horizontal nodes: a blue 'Premise' box (labeled 'premise.json'), a purple 'Arc' box (labeled 'arc.json'), and an orange 'Sequences' box (labeled 'sequence.json'). A green 'Scenes' box (labeled 'scenes.json') is positioned below the 'Arc' box. Each node contains a small cardboard robot icon. New elements in this diagram are three smaller golden 'Enhancement Agent' robots, similar to the larger one, positioned along the arrows: one between 'Premise' and 'Arc', one between 'Arc' and 'Sequences', and one between 'Arc' and 'Scenes'. Each small golden robot has an arrow pointing from it towards the next stage of the flow.",
+      "key_message": "This slide introduces the concept of 'Enhancement Agents' to refine the outputs generated at each stage of the screenplay development process, as depicted by a modified flowchart with additional robot icons representing these new agents."
+    },
+    {
+      "slide_index": 17,
+      "title": "Generalizing to Other Documents",
+      "bullets": [
+        "By modifying the agent prompts, this hierarchical flow can be used for other long text documents"
+      ],
+      "visual_elements": "The slide features a large table with six columns and six rows, titled 'Document', 'Premise', 'Arc', 'Sequence', 'Scene', and 'Artist Rendering', all with dark blue headers on a light gray background. The first column, 'Document', lists five types: 'Book', 'Podcast', 'Song', 'Lecture', and 'Business plan'. For each document type, the corresponding 'Premise', 'Arc', 'Sequence', and 'Scene' elements are listed (e.g., for 'Book': 'Premise', 'Table of contents', 'Chapter', 'Sub-chapter'). The last column, 'Artist Rendering', contains a small, stylized image of the AWESOM-O robot for each document type, depicted in a relevant setting (e.g., writing at a desk for 'Book', with a microphone for 'Podcast', on a stage for 'Song', at a podium for 'Lecture', and in a boardroom for 'Business plan').",
+      "key_message": "This slide illustrates how the previously described hierarchical AI agent flow, originally designed for screenplays, can be generalized and applied to generate various other long-form text documents by adapting the agent prompts and mapping the stages to their respective structural components."
+    },
+    {
+      "slide_index": 18,
+      "title": "Coding Session",
+      "bullets": [
+        "Write a short screenplay using Awesome-O",
+        "Add enhancement agents to the agentic flow",
+        "Modify Awesome-O for different document types"
+      ],
+      "visual_elements": "The slide has a light gray background with the title 'Coding Session' in large, bold dark blue text at the top. Below the title are three bold black bullet points. The bottom half of the slide features a dark blue rectangular area containing a flowchart diagram. The flowchart shows four prominent rectangular nodes, each with a bold white label and a smaller white filename: a blue 'Premise' box ('premise.json'), a purple 'Arc' box ('arc.json'), an orange 'Sequences' box ('sequence.json'), and a green 'Scenes' box ('scenes.json'). Each node also contains a small cardboard robot icon labeled 'A.W.E.S.O.M.-O'. Arrows connect 'Premise' to 'Arc', 'Arc' to 'Sequences', and 'Arc' to 'Scenes'. Positioned along each of these arrows is a smaller golden robot with blue glowing eyes.",
+      "key_message": "This slide outlines the practical objectives for a coding session, focusing on using the Awesom-O agent to generate screenplays, integrating enhancement agents, and adapting the flow for diverse document types, visually summarizing the agentic process with enhancement agents."
+    }
+  ],
+  "slide_count": 18
+}

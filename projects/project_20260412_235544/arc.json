@@ -1,0 +1,70 @@
+{
+  "flow_summary": "This lecture introduces the inherent difficulties AI faces in generating long, coherent documents in a single pass, using screenplays as a detailed example due to their complex hierarchical nature. It then presents a novel, step-by-step hierarchical agentic AI architecture designed to overcome these challenges. The core of the lecture unpacks each specialized agent within this flow – Premise, Arc, Sequence, and Scene Agents – illustrating their functions and the structured JSON outputs they produce. Following this, the lecture expands on how 'enhancement agents' can be integrated to refine and improve intermediate outputs, and critically, how this entire architecture can be generalized and adapted to generate various other long-form document types. The presentation culminates in a call to action for a practical coding session, inviting attendees to apply and modify the discussed agentic flow.",
+  "phases": [
+    {
+      "name": "Introduction: The Problem of Long-Form AI Generation",
+      "slide_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "purpose": "To introduce the lecture, establish the overarching challenge of generating long, coherent documents with AI, and detail the specific domain of screenplays as a structured problem to be solved."
+    },
+    {
+      "name": "The Core Hierarchical Agentic Screenplay Flow",
+      "slide_indices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "purpose": "To present the central solution: a step-by-step, hierarchical agentic architecture for screenplay generation. This phase details each specialized agent (Premise, Arc, Sequence, Scene) and showcases their respective structured outputs with concrete examples."
+    },
+    {
+      "name": "Enhancing the Generation Process",
+      "slide_indices": [
+        16
+      ],
+      "purpose": "To introduce the concept and implementation of 'Enhancement Agents' and demonstrate how they can be integrated into the workflow to refine and improve the quality of intermediate outputs."
+    },
+    {
+      "name": "Generalizing the Architecture to Other Document Types",
+      "slide_indices": [
+        17
+      ],
+      "purpose": "To illustrate the broad applicability and adaptability of the hierarchical agentic flow, demonstrating how it can be generalized beyond screenplays to create various other complex long-form text documents."
+    },
+    {
+      "name": "Conclusion and Practical Application",
+      "slide_indices": [
+        18
+      ],
+      "purpose": "To summarize the lecture's key takeaways and provide an overview of the upcoming hands-on coding session, encouraging attendees to practically engage with and modify the presented AI architecture."
+    }
+  ],
+  "acts": [
+    {
+      "title": "Part 1: Setting the Stage – Challenges and Structure",
+      "slide_range": "1-4",
+      "summary": "This part introduces the lecture by highlighting the difficulties of one-shot AI generation for long documents and outlines the hierarchical structure of screenplays, laying the groundwork for the proposed solution."
+    },
+    {
+      "title": "Part 2: The Agentic Solution – Building Screenplays Step-by-Step",
+      "slide_range": "5-15",
+      "summary": "The core of the lecture, this section details the hierarchical agentic flow, explaining the function of each specialized agent (Premise, Arc, Sequence, Scene) and demonstrating their outputs with concrete JSON examples to show how a screenplay is constructed."
+    },
+    {
+      "title": "Part 3: Expansion, Generalization, and Application",
+      "slide_range": "16-18",
+      "summary": "This final part discusses how the architecture can be enhanced with refinement agents, demonstrates its generalizability to other document types, and concludes with an outline for a practical coding session."
+    }
+  ]
+}

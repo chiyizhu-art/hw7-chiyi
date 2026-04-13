@@ -1,0 +1,7 @@
+# Gemini SDK — provides `from google import genai`.
+# Do NOT install the PyPI package named `google` (it breaks that import).
+# Do NOT add google-generativeai; this project uses google-genai only.
+google-genai>=1.0.0
+python-dotenv>=1.0.0
+Pillow>=10.0.0
+PyMuPDF>=1.24.0

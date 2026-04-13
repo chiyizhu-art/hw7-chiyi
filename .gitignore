@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Submission: exclude generated media (keep JSON under projects/ if desired)
+projects/*/slide_images/
+projects/*/audio/
+*.mp4
+projects/**/*.mp3
+projects/**/*.png

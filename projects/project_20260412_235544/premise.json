@@ -1,0 +1,13 @@
+{
+  "thesis": "This lecture presents a hierarchical, agentic AI architecture designed to overcome the challenges of generating long, coherent documents like screenplays in a step-by-step manner, demonstrating its effectiveness and generalizability to other complex text forms.",
+  "scope": "The lecture covers the difficulties of one-shot long-form AI generation, details a hierarchical agentic flow for generating screenplays (including Premise, Arc, Sequence, and Scene agents), explores the role of enhancement agents, and illustrates how this architecture can be adapted for various other long document types.",
+  "learning_objectives": [
+    "Identify the key challenges associated with using AI to generate long, coherent documents in a single pass.",
+    "Describe the hierarchical structure of a screenplay and how it informs an agentic generation process.",
+    "Explain the function of each specialized agent (Premise, Arc, Sequence, Scene) within the proposed screenplay generation flow.",
+    "Understand how enhancement agents can be integrated into the workflow to refine and improve intermediate outputs.",
+    "Apply the principles of the hierarchical agentic flow to conceptualize generation strategies for other long-form document types.",
+    "Implement or modify an agentic flow for structured document generation in a practical coding session."
+  ],
+  "audience": "Technical professionals, such as AI/ML engineers, data scientists, or developers, interested in advanced AI applications for natural language generation and structured document creation."
+}

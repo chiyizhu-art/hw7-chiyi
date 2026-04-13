@@ -1,0 +1,27 @@
+{
+  "tone": "conversational, informal, enthusiastic, energetic, direct, engaging, friendly, relatable",
+  "pacing": "generally fast-paced, but with intentional pauses for emphasis, rhetorical questions, or to mimic thought processes. Uses a conversational rhythm, often with rapid delivery of anecdotes.",
+  "fillers": [
+    "like",
+    "you know",
+    "um",
+    "yeah",
+    "right?",
+    "okay",
+    "bro",
+    "what's his name"
+  ],
+  "humor": "self-deprecating, playful, sarcastic/ironic, relatable, occasionally dry or dark. Uses exaggeration and informal exclamations.",
+  "teaching_style": "anecdotal, examples-first, practical/hands-on, step-by-step, engaging, interactive, often connecting concepts to real-world implications or current events.",
+  "transitions": [
+    "Okay",
+    "So, yeah",
+    "Alright",
+    "Now",
+    "By the way",
+    "And then",
+    "Let's see",
+    "That being said",
+    "Anyway, so..."
+  ]
+}
